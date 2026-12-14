@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:59:46.869Z",
+  "generated_at": "2026-12-14T11:21:29.631Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -39,6 +39,17 @@
       "last_pushed_at": "2026-12-14T09:59:47.318Z",
       "language": "python",
       "lines": 10
+    },
+    "math:7": {
+      "kind": "math",
+      "id": "7",
+      "title": "Vector Operations",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/7",
+      "path": "math/0007-vector-operations",
+      "first_solved_at": "2026-12-14T11:21:30.505Z",
+      "last_pushed_at": "2026-12-14T11:21:30.505Z"
     }
   }
 }
