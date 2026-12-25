@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**27** solved · 9 problems · 0 labs · 10 math · 8 intuition
+**28** solved · 10 problems · 0 labs · 10 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [One-Hot Encoding of Nominal Values](https://www.deep-ml.com/problems/34) | easy | 2026-12-23 | [solution](problems/0034-one-hot-encoding-of-nominal-values) |
 | [Random Train/Validation/Test Split with Shuffling](https://www.deep-ml.com/problems/1058) | easy | 2026-12-19 | [solution](problems/1058-random-train-validation-test-split-with-shuffling) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-15 | [solution](problems/0002-transpose-of-a-matrix) |
+| [Dummy Classifier Baseline](https://www.deep-ml.com/problems/847) | medium | 2026-12-25 | [solution](problems/0847-dummy-classifier-baseline) |
 | [StandardScaler Fit and Transform](https://www.deep-ml.com/problems/842) | medium | 2026-12-23 | [solution](problems/0842-standardscaler-fit-and-transform) |
 
 ## Math
